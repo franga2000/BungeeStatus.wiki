@@ -1,4 +1,7 @@
-###CONFIGURATION:
+The configuration is split between two files:
+* **config.php** stores your settings
+* **servers.json** stores your servers.
+
 config.php:
 ```php
 $password = 'CHANGE-THIS'; //The password used to perform API calls
