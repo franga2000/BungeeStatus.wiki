@@ -33,3 +33,5 @@ servers.json:
 
 Please test your config using a JSON parser (http://www.jsoneditoronline.org) before asking for help.
 You probably forgot a comma somewhere :P
+
+Since servers.json is included in the download you can just modify the included one, but be careful when updating so you don't overwrite yout current settings.
