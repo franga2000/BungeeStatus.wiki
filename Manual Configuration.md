@@ -9,7 +9,7 @@ config.php:
     'password' =>       'CHANGE-THIS', //The password used to access the admin page
     'columns' =>        2, //The number of columns of serverson the main page
     'player_columns'=>  2, //The number of columns of playerson the server page
-    'nojava' =>         false, //The number of columns of playerson the server page
+    'nojava' =>         false, //Switch to the old loading system
     'toolbar' =>        "top" //Location of the toolbar
 ```
 servers.json:
