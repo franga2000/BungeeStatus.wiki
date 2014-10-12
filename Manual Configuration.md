@@ -1,3 +1,5 @@
+**This requires knowledge of basic JSON and PHP syntax. It's recommended to use the admin page for everything except for the initial configuration.**
+
 The configuration is split between two files:
 * **config.php** stores your settings
 * **servers.json** stores your servers.
