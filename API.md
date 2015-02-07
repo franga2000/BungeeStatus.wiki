@@ -13,6 +13,6 @@ To change the offline reason, send the folowing to the **/API/offline.php** page
 
 GET example:
 
-`http://example.com/BungeeStatus/?server=1&reason=Scheduled backup&hash=482c811da5d5b4bc6d497ffa98491e38`
+`http://example.com/BungeeStatus/?server=1&reason="Scheduled backup"&hash="482c811da5d5b4bc6d497ffa98491e38"`
 
 Of course, GET requests must be URL-encoded.
