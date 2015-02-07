@@ -9,5 +9,5 @@
 ###For developers
 * [API](API)
 * [Contributing](Contributing)
- * [Features](Contributing%3A-Features)
- * [Code style](Contributing%3A-Code-style)
+ * [Features](Contributing#features)
+ * [Code style](Contributing#code-style)
