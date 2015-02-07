@@ -7,14 +7,14 @@ The configuration is split between three files:
 
 config.php:
 ```php
-    'password' =>       'CHANGE-THIS', //The password used to access the admin page
+    'password' => 'CHANGE-THIS', //The password used to access the admin page
 ```
 
 config.json:
 ```json
     {
-        "columns": <number of servers in a row>,
-        "player_columns": <number of players in a row>, 
+        "columns": number of servers in a row,
+        "player_columns": number of players in a row, 
          "toolbar": "<position of the toolbar (top/boootm)>" 
     }
 ```
