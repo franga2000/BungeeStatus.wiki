@@ -14,5 +14,5 @@ Here, you will find everything you need to know about installing, configuring an
 ###For developers
 * [API](API)
 * [Contributing](Contributing)
- * [Features](Contributing:-Features)
- * [Code style](Contributing:-Code-style)
+ * [Features](Contributing%3A-Features)
+ * [Code style](Contributing%3A-Code-style)
