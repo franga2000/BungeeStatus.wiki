@@ -10,6 +10,7 @@ Here, you will find everything you need to know about installing, configuring an
 * [Initial configuration](Initial-configuration)
 * [Admin page](Admin-page)
 * [Manual configuration](Manual-configuration)
+
 ###For developers
 * [API](API)
 * [Contributing](Contributing)
