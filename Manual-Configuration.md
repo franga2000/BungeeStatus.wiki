@@ -13,8 +13,8 @@ config.php:
 config.json:
 ```json
     {
-        "columns": number of servers in a row,
-        "player_columns": number of players in a row, 
+        "columns": "<number of servers in a row>",
+        "player_columns": "<number of players in a row>", 
          "toolbar": "<position of the toolbar (top/boootm)>" 
     }
 ```
