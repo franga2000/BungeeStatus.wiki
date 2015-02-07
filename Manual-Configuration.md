@@ -1,16 +1,22 @@
 **This requires knowledge of basic JSON and PHP syntax. It's recommended to use the admin page for everything except for the initial configuration.**
 
-The configuration is split between two files:
-* **config.php** stores your settings
-* **servers.json** stores your servers.
+The configuration is split between three files:
+* **config.php** stores your password
+* **config.json** stores your settings
+* **servers.json** stores your servers
 
 config.php:
 ```php
     'password' =>       'CHANGE-THIS', //The password used to access the admin page
-    'columns' =>        2, //The number of columns of servers on the main page
-    'player_columns'=>  2, //The number of columns of players on the server page
-    'nojava' =>         false, //Switch to the old loading system
-    'toolbar' =>        "top" //Location of the toolbar
+```
+
+config.json:
+```json
+    {
+        "columns": <number of servers in a row>,
+        "player_columns": <number of players in a row>, 
+         "toolbar": "<position of the toolbar (top/boootm)>" 
+    }
 ```
 servers.json:
 ```json
