@@ -5,12 +5,12 @@ The configuration is split between three files:
 * **config.json** stores your settings
 * **servers.json** stores your servers
 
-config.php:
+###config.php:
 ```php
     'password' => 'CHANGE-THIS', //The password used to access the admin page
 ```
 
-config.json:
+###config.json:
 ```json
     {
         "columns": "<number of servers in a row>",
@@ -18,7 +18,7 @@ config.json:
          "toolbar": "<position of the toolbar (top/boootm)>" 
     }
 ```
-servers.json:
+###servers.json:
 ```json
 {
   "servers": [
