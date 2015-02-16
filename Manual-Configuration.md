@@ -20,23 +20,21 @@ The configuration is split between three files:
 ```
 ###servers.json:
 ```json
-{
-  "servers": [
-    {
-      "Name": "Server display name",
-      "Adress": "Server adress",
-      "Port": "Server QUERY port",
-      "Description": "Description (optional)",
-      "Offline_reason": "Reason shown when the server is offline (optional)"
-    },
-    {
-      "Name": "Hub",
-      "Adress": "127.0.0.1",
-      "Port": 25570,
-      "Description": "The server used for passing between servers"
-    }
-  ]
-}
+[
+  {
+    "Name": "Server display name",
+    "Adress": "Server adress",
+    "Port": "Server QUERY port",
+    "Description": "Description (optional)",
+    "Offline_reason": "Reason shown when the server is offline (optional)"
+  },
+  {
+    "Name": "Hub",
+    "Adress": "127.0.0.1",
+    "Port": 25570,
+    "Description": "The server used for passing between servers"
+  }
+]
 ```
 **Everything except the port MUST HAVE QUOTES!**
 
