@@ -12,11 +12,11 @@ The configuration is split between three files:
 
 ###config.json:
 ```json
-    {
-        "columns": "<number of servers in a row>",
-        "player_columns": "<number of players in a row>", 
-         "toolbar": "<position of the toolbar (top/boootm)>" 
-    }
+{
+    "columns": "<number of servers in a row>",
+    "toolbar": "<position of the toolbar (top/bottom/none)>", 
+    "3d_avatars": "<whether to use 3D or 2D avatars (true/false)>"
+}
 ```
 ###servers.json:
 ```json
