@@ -10,35 +10,35 @@ Here, you will find everything you need to know about contributing to this proje
 ##Code style
 ###General
 Indentation by **tabs**
-```
-if (something) {
+```js
+while (something) {
 	doSomething();
 }
 ```
 Single line comments for single line of code, multiline for functions and alike:
-```
+```js
 /* Short function for googling cats */
 function getCats(number) {
     return extractImages(Google.getImageSearch().query("cats", number)); // Extract cat images from google search
 }
 ```
 Empty lines separating functionally different code:
-```
+```js
 conf = readFromConfig();
 conf.set("something", "something else");
 conf.save();
-				# Newline separates config from cats
+				// Newline separates config from cats
 cats = getCats(Number.POSITIVE_INFINITY);
 for (cat : cats) echo cat;
 ```
 Open brackets on the same line as statement
-```
+```js
 if (something) {
 } else {
 }
 ```
 Shorthand statements on same line
-```
+```js
 if (something) reutrn 1;
 else return 0;
 ```
