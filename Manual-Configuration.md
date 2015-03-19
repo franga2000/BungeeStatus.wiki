@@ -12,7 +12,6 @@ The configuration is split between three files:
 
 ###config.json:
 ```json
-
 {
     "columns": "<number of servers in a row (no quotes)>",
     "toolbar": "<position of the toolbar (top/bottom/none)>", 
