@@ -12,10 +12,13 @@ The configuration is split between three files:
 
 ###config.json:
 ```json
+
 {
-    "columns": "<number of servers in a row>",
+    "columns": "<number of servers in a row (no quotes)>",
     "toolbar": "<position of the toolbar (top/bottom/none)>", 
-    "3d_avatars": "<whether to use 3D or 2D avatars (true/false)>"
+    "title": "<the title to show on the first page)",
+    "avatar_type": "<avatar type to use (2d/2d_helm/3d/3d_helm)>", 
+    "session_fix": "<whether to use 3D or 2D avatars (true/false, no quotes)>"
 }
 ```
 ###servers.json:
